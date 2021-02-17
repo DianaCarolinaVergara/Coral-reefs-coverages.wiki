@@ -7,13 +7,13 @@ Change in coral reefs through time. Changes due to IOTA hurricane
 
  
 
-Diana Carolina Vergara-Florez 1,2
+Diana Carolina Vergara-Florez (1,2)
 
-Shaliny Ramirez Palma 2 
+Shaliny Ramirez Palma (2) 
 
-Corporation Center of Excellence in Marine Sciences (CEMarin) - Early-Stage Researcher 1  
+(1) Corporation Center of Excellence in Marine Sciences (CEMarin) - Early-Stage Researcher   
 
-Universidad de los Andes, Facultad de Ciencias, Departamento de Ciencias Biológicas, Laboratorio de Biología Molecular Marina (BIOMMAR) 2 
+(2) Universidad de los Andes, Facultad de Ciencias, Departamento de Ciencias Biológicas, Laboratorio de Biología Molecular Marina (BIOMMAR) 
 
 ___________________________________________________ 
 
